@@ -4,7 +4,7 @@
 
 The current environment runs on a Windows 11 host using Oracle VirtualBox. Project 1 deploys a single Ubuntu Server named control using ordinary NAT networking.
 
-'mermaid
+~~~mermaid
 flowchart LR
     Internet[Internet and Ubuntu repositories]
     NAT[VirtualBox ordinary NAT]
@@ -18,7 +18,7 @@ flowchart LR
     Control -.-> |Future Adapter 2: static 10.10.10.10/24| Internal
     Internal -.-> |Future static 10.10.10.20/24| Stable
     Internal -.-> |Future static 10.10.10.30/24| Canary
-'
+~~~
 
 ## Current Network Design
 
