@@ -1,0 +1,79 @@
+UBUNTU ISO VERIFICATION
+=======================
+
+PROJECT: Secure Linux Infrastructure
+SCOPE: Project 1 - Linux Control Server
+VERIFICATION DATE: [11/28/2026]
+
+INSTALLATION MEDIA
+------------------
+Operating System: Ubuntu Server 26.04.1 LTS
+Architecture: AMD64 / x86-64
+
+Files:
+- ubuntu-26.04.1-live-server-amd64.iso
+- SHA256SUMS
+- SHA256SUMS.gpg
+
+OFFICIAL SOURCES
+----------------
+Ubuntu Releases: https://releases.ubuntu.com/
+Ubuntu Download Verification: https://ubuntu.com/tutorials/how-to-verify-ubuntu
+
+VERIFICATION TOOLS
+------------------
+Gpg4win 5.1.2
+Kleopatra
+GnuPG
+Windows PowerShell Get-FileHash
+
+SIGNING KEY VERIFICATION
+------------------------
+Signing Authority: Ubuntu CD Image Signing Key
+
+Signing Key Fingerprint:
+8439 38DF 228D 22F7 B374 2BC0 D94A A3F0 EFE2 1092
+
+Fingerprint Verification: PASS
+GPG Signature Verification: PASS
+Signature Result: Good signature
+
+A trust warning was displayed because the signing key was not personally certified in the local GnuPG trust database. The signing-key fingerprint was independently checked against the trusted reference.
+
+SHA-256 INTEGRITY VERIFICATION
+-----------------------------
+Expected SHA-256:
+
+cc8a95cde20f6ced61a322420de00f10cc3c90ced545daa46cb9c1a117f1d927
+
+Observed SHA-256:
+
+cc8a95cde20f6ced61a322420de00f10cc3c90ced545daa46cb9c1a117f1d927
+
+Checksum Comparison: MATCH
+Integrity Verification: PASS
+
+SECURITY DECISIONS
+------------------
+- Used official Ubuntu installation media.
+- Verified the signed checksum information.
+- Validated the signing-key fingerprint.
+- Compared the downloaded ISO checksum against the expected checksum.
+- Attached the verified ISO only after completing verification.
+- Excluded private Windows paths and unrelated GnuPG keys from public evidence.
+
+ENTERPRISE APPLICATION
+----------------------
+Software integrity and authenticity verification reduce the risk of deploying corrupted or unauthorized installation media.
+
+Checksum verification establishes whether a file matches the expected content. Signature verification establishes whether the checksum information was signed by the corresponding signing key.
+
+Fingerprint validation establishes confidence that the correct signing key is being used.
+
+FINAL RESULT
+------------
+Signature Verification: PASS
+Fingerprint Verification: PASS
+Checksum Verification: PASS
+
+The verified installation media was approved for the Project 1 control server deployment.

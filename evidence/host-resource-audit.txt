@@ -1,0 +1,80 @@
+ST RESOURCE AUDIT
+===================
+
+PROJECT: Secure Linux Infrastructure
+SCOPE: Project 1 - Linux Control Server
+
+HOST ENVIRONMENT
+----------------
+Operating System: Windows 11 Pro
+Architecture: x86-64
+Processor: Intel Core Ultra 7 256V
+Logical Processors: 8
+Installed Memory: 16 GB
+Available Memory After Optimization: Approximately 4.43 GB
+Available Disk Space: Approximately 727.83 GB
+Hardware Virtualization: Enabled
+Administrative Access: Confirmed
+VirtualBox Version: 7.2.12
+
+RESOURCE VALIDATION
+-------------------
+CPU: PASS
+Sufficient logical processors available for the approved VM allocation.
+
+RAM: PASS
+Available memory improved after reviewing and reducing unnecessary background processes. Sufficient memory was available for the initial control server.
+
+DISK: PASS
+Available storage supports the dynamically allocated virtual disk, snapshots, and project evidence.
+
+VIRTUALIZATION: PASS
+Hardware virtualization was enabled and VirtualBox was operational.
+
+VIRTUALBOX: PASS
+Installed version was verified using VBoxManage.
+
+APPROVED VM ALLOCATION
+----------------------
+Virtual Machine: control
+Virtual CPUs: 2
+Memory: 2048 MB
+Virtual Disk: 25 GB
+Disk Format: Dynamically allocated VDI
+Storage Controller: SATA
+Firmware: EFI
+Adapter 1: Ordinary NAT
+Adapter 2: Disabled
+
+RESOURCE ALLOCATION DECISION
+----------------------------
+The approved allocation supports the initial Ubuntu Server deployment while preserving resources for the Windows host.
+
+Dynamic disk allocation reduces initial physical storage consumption while allowing the virtual disk to grow as required.
+
+Additional resource assessments must be performed before deploying the planned Stable and Canary servers.
+
+VERIFICATION METHODS
+--------------------
+Windows PowerShell resource inspection
+Win32_Processor
+Win32_ComputerSystem
+Win32_LogicalDisk
+VBoxManage --version
+VBoxManage list hostinfo
+VBoxManage showvminfo
+
+SECURITY AND PRIVACY
+--------------------
+This document contains only resource information relevant to the infrastructure deployment.
+
+Windows usernames, hostnames, profile paths, hardware serial numbers, MAC addresses, public IP addresses, and unrelated device information are excluded.
+
+Raw Windows host audit output remains outside the public repository.
+
+FINAL RESULT
+------------
+Host resource assessment: PASS
+
+The host was approved for the initial single-server Project 1 deployment. Future multi-server deployments require additional capacity validation.
+

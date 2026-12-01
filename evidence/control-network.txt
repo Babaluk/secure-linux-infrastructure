@@ -1,0 +1,30 @@
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s3           UP             10.0.2.15/24 metric 100 [redacted][redacted] 
+default via 10.0.2.2 dev enp0s3 proto dhcp src 10.0.2.15 metric 100 
+10.0.2.0/24 dev enp0s3 proto kernel scope link src 10.0.2.15 metric 100 
+10.0.2.2 dev enp0s3 proto dhcp scope link src 10.0.2.15 metric 100 
+[redacted] via 10.0.2.2 dev enp0s3 proto dhcp src 10.0.2.15 metric 100 
+PING 10.0.2.2 (10.0.2.2) 56(84) bytes of data.
+64 bytes from 10.0.2.2: icmp_seq=1 ttl=64 time=0.791 ms
+64 bytes from 10.0.2.2: icmp_seq=2 ttl=64 time=0.393 ms
+64 bytes from 10.0.2.2: icmp_seq=3 ttl=64 time=0.234 ms
+
+--- 10.0.2.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2040ms
+rtt min/avg/max/mdev = 0.234/0.472/0.791/0.234 ms
+Link 2 (enp0s3)
+    Current Scopes: DNS
+         Protocols: +DefaultRoute -LLMNR -mDNS -DNSOverTLS DNSSEC=no/unsupported
+Current DNS Server: [redacted]
+       DNS Servers: [redacted]
+     Default Route: yes
+ubuntu.com: 185.125.190.20                                  -- link: enp0s3
+            185.125.190.21                                  -- link: enp0s3
+            185.125.190.29                                  -- link: enp0s3
+            2620:2d:4000:1::26                              -- link: enp0s3
+            2620:2d:4000:1::28                              -- link: enp0s3
+            2620:2d:4000:1::27                              -- link: enp0s3
+
+-- Information acquired via protocol DNS in 86.7ms.
+-- Data is authenticated: no; Data was acquired via local or encrypted transport: no
+-- Data from: network

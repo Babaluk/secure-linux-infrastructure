@@ -1,0 +1,73 @@
+# Project 1 Independent Knowledge Check
+
+## Objective
+
+Evaluate understanding of Linux infrastructure provisioning, virtualization, software supply chain security, networking, troubleshooting, system administration, and version control.
+
+Complete this assessment independently before consulting previous documentation or guided solutions.
+
+## Question 1: Hypervisor Resource Allocation
+
+Why were two virtual CPUs and 2048 MB of RAM allocated to the control server? Which host resource checks support this allocation, and what symptoms might indicate insufficient resources?
+
+**Answer:**
+
+## Question 2: Dynamic Virtual Disk
+
+What is the difference between a dynamically allocated VDI and a fixed-size virtual disk? Does a 25 GB dynamically allocated VDI immediately consume 25 GB of physical storage?
+
+**Answer:**
+
+## Question 3: EFI Boot Process
+
+Why did the control server initially report that no bootable device was available? How would you distinguish a firmware problem from a missing installation medium or an empty virtual disk?
+
+**Answer:**
+
+## Question 4: Software Integrity and Authenticity
+
+What is the difference between SHA-256 checksum verification and GPG signature verification? Why should both be performed before installing an operating system?
+
+**Answer:**
+
+## Question 5: Establishing Trust
+
+Why is verifying the signing-key fingerprint important? What does a good GPG signature with an untrusted-key warning mean?
+
+**Answer:**
+
+## Question 6: Virtual Network Architecture
+
+Why does Adapter 1 use ordinary NAT instead of bridged networking? Explain the purpose of the future Adapter 2 Internal Network and why it should not introduce another default gateway or DNS route.
+
+**Answer:**
+
+## Question 7: DHCP and Routing
+
+What information does DHCP provide to the control server? Explain the purpose of the /24 network prefix, the default gateway, and the routing table. Which commands would you use to verify each component?
+
+**Answer:**
+
+## Question 8: DNS Troubleshooting
+
+A Linux server can successfully ping its default gateway but cannot resolve ubuntu.com. Describe your investigation order, the commands you would use, and how you would distinguish a DNS configuration problem from a network connectivity problem.
+
+**Answer:**
+
+## Question 9: Services and Network Sockets
+
+What is the difference between a running service and a listening network socket? Explain how systemctl and ss can be used to evaluate system health and network exposure. Why is an unnecessary listening service a security concern?
+
+**Answer:**
+
+## Question 10: Git and Secure Repository Publication
+
+Explain the difference between the Git working tree, staging area, local commit history, and remote repository. Why must sensitive information be removed before committing, and how does SSH public-key authentication support secure GitHub access?
+
+**Answer:**
+
+## Assessment Completion
+
+Status: Pending independent assessment.
+
+All questions remain unanswered until the independent assessment is performed.
