@@ -13,7 +13,7 @@ This six-project learning path develops practical infrastructure engineering ski
 
 ## Project 1: Linux Infrastructure Control Server
 
-Manually provisioned an Ubuntu Server virtual machine, verified installation media, established an operational baseline, and diagnosed three controlled infrastructure failures using evidence-driven troubleshooting.
+Manually provisioned an Ubuntu Server virtual machine, verified installation media, established an operational baseline, and diagnosed four controlled insfrastructure experiments using evidence-driven troubleshooting.
 
 ## Tools and Versions
 
@@ -78,7 +78,7 @@ The following files form the planned Project 1 documentation and evidence packag
 |---|---|---|
 | Missing boot media | No attached bootable operating system or installation media | Attached verified Ubuntu ISO |
 | Disconnected Adapter 1 | Virtual adapter configured as Not attached | Restored ordinary NAT |
-| DNS resolution failure | Incorrect runtime DNS resolver | Reverted per-link DNS override |
+| DNS resolution failure | Incorrect runtime DNS resolver | Reverted per-link DNS override | Memory under-allocation | RAM reduced from 2048 to 1024 | Restored control-pre-resource-test snapshot |
 
 Recovery was validated through system inspection, interface addressing, routing, gateway connectivity, DNS resolution, and service health checks.
 
@@ -98,3 +98,6 @@ This repository documents a personal infrastructure learning environment, not a 
 - Ordinary NAT provides outbound connectivity, while the planned Internal Network will support isolated server-to-server communication.
 - Sensitive information must be removed before entering public version-control history.
 - Configuration validation and functional validation are both necessary to confirm successful recovery.
+- Resource under-allocation can reduce available capacity without causing an immediate outage.
+- Snapsshots provide a repeatable method for restoring a known-good infrastructure configuration.
+

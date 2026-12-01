@@ -97,3 +97,30 @@ Private network subnet: 10.10.10.0/24
 - evidence/control-network.txt
 
 Project 2 must begin from the verified Project 1 operational baseline. Planned infrastructure must not be represented as deployed until implementation and validation are complete.
+
+## Resource Recovery and Project 2 Readiness
+
+- Base memory restored to 2048 MB.
+- Processor allocation remains at 2 vCPUs.
+- Virtual storage remains a 25 GB dynamically allocated VDI.
+- EFI firmware configuration remains unchanged.
+- Adapter 1 remains attached to ordinary NAT.
+- Adapter 2 remains disabled.
+- The infra-lab Internal Network has not yet been created.
+- Resource under-allocation was investigated and successfully recovered using snapshot restoration.
+- Guest memory and service health were verified following recovery.
+
+### Recovery Snapshots
+
+- control-pre-boot-test: Preserved.
+- control-pre-troubleshooting: Preserved.
+- control-pre-resource-test: Preserved.
+- control-operational-baseline: Pending final certification.
+
+### Project 2 Starting Conditions
+
+Preserve the existing control server, Git repository, SSH credentials, verified Ubuntu installation media, and recovery snapshots.
+
+The stable and canary servers will be provisioned during Project 2.
+
+The independent knowledge assessment remains pending. The assisted study guide is available for future review.

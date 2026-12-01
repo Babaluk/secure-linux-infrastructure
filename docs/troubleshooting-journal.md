@@ -39,3 +39,29 @@
 - **Enterprise lesson:** IP reachabilty and DNS resolution must be tested independently. Successful gateway connectivfity does not gurantee successful name resolution. Configuration validatyion and functional validation are both necessary to confirm recovery.
 - **Safe reproduction:** Confirmed the healthy network baseline and recovery snapshot before temoporarily assigning 203.0.113.1 as the per-link DNS resolver using resolvectl. No persistent network configuration was modified. 
 .
+
+## Exercise 4: Memory Under-Allocation
+
+- **Symptom:** The control server operated below its approved memory allocation. The server successfully booted and allowed authentication without noticeable performance degradation.
+
+- **Safe reproduction:** Created the control-pre-resource-test recovery snapshot before reducing the virtual machine's base memory from 2048 MB to 1024 MB. CPU, storage, firmware, and networking configurations remained unchanged.
+
+- **Hypotheses:** Insufficient memory allocation, excessive resource consumption, CPU bottlenecks, storage problems, or failed system services.
+
+- **Progressive hints used:** Compared guest-visible memory with the original operational baseline and the VirtualBox memory configuration. Used guided assistance to interpret memory availability and swap utilization.
+
+- **Evidence:** The free -m command reported 937 MiB of total guest-visible memory, 189 MiB used, 503 MiB free, 265 MiB of buffer/cache, and 747 MiB available. Swap usage remained at 0 MiB. The top command was used to inspect live resource consumption. The systemctl --failed --no-pager command reported zero failed units.
+
+- **Eliminated alternatives:** No service failures, active swapping, memory exhaustion, or noticeable performance degradation were observed. The evidence did not establish a CPU or storage fault.
+
+- **Root cause:** The VirtualBox base-memory allocation was deliberately reduced from 2048 MB to 1024 MB, placing the server below its approved operational baseline.
+
+- **Impact:** Available memory decreased from 1438 MiB to 747 MiB, representing an approximately 48.1% reduction in available memory. The minimal workload continued operating without observable disruption.
+
+- **Recovery:** Gracefully powered off the control server and restored the control-pre-resource-test snapshot.
+
+- **Validation:** Confirmed that the original memory allocation was restored and checked guest-visible memory and systemd service health. Recovery evidence was captured separately.
+
+- **Security consideration:** Availability is a component of infrastructure security. The experiment was restricted to the disposable control VM without modifying Windows host settings or unrelated virtual machines.
+
+- **Enterprise application:** Resource under-allocation does not necessarily cause an immediate outage. Establishing resource baselines and monitoring available capacity helps engineers identify configuration drift and reduced resource headroom before production workloads are affected.
