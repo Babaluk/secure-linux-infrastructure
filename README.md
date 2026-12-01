@@ -87,3 +87,14 @@ Recovery was validated through system inspection, interface addressing, routing,
 Passwords, private SSH keys, authentication tokens, sensitive host information, and raw Windows audit data must remain outside this repository.
 
 This repository documents a personal infrastructure learning environment, not a production deployment. Project 2 infrastructure remains planned and has not yet been deployed.
+
+## Project 1 Lessons Learned
+
+- Software integrity and authenticity must be verified before deploying infrastructure.
+- Establishing a known-good operational baseline makes configuration drift and infrastructure failures easier to identify.
+- Network interface state, IP addressing, routing, gateway reachability, and DNS resolution must be investigated separately.
+- Evidence-driven troubleshooting helps isolate root causes instead of treating downstream symptoms.
+- Targeted recovery is preferable to restoring an entire system when the root cause is understood.
+- Ordinary NAT provides outbound connectivity, while the planned Internal Network will support isolated server-to-server communication.
+- Sensitive information must be removed before entering public version-control history.
+- Configuration validation and functional validation are both necessary to confirm successful recovery.
