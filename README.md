@@ -101,3 +101,42 @@ This repository documents a personal infrastructure learning environment, not a 
 - Resource under-allocation can reduce available capacity without causing an immediate outage.
 - Snapsshots provide a repeatable method for restoring a known-good infrastructure configuration.
 
+
+
+### Project 2A Remediation — Secure Infrastructure Migration
+
+**Status:** Complete
+
+Migrated three Ubuntu Server virtual machines from a laptop
+to a dedicated desktop virtualization host using a controlled,
+security-conscious migration process.
+
+**Engineering competencies demonstrated:**
+
+- Infrastructure capacity planning
+- Virtualization and dependency management
+- Host security assessment
+- Windows Firewall and network troubleshooting
+- SSH public-key authentication and least-privilege access
+- Secure SFTP transfers
+- SHA256 integrity verification
+- Snapshot preservation and rollback planning
+- Post-migration acceptance testing
+
+**Results:**
+
+- Three virtual machines successfully migrated.
+- All five Control snapshots preserved.
+- All three servers successfully operated concurrently.
+- Original source VMs retained for rollback.
+- Temporary migration access closed after validation.
+
+**Technical documentation:**
+
+- [Change Window 1 — Migration Readiness](docs/project-2a-remediation/change-window-1-migration-readiness.md)
+- [Change Window 2 — Migration Execution and Validation](docs/project-2a-remediation/change-window-2-migration-execution.md)
+
+**Outstanding risk:** Additional Windows host security
+hardening remains deferred. Environment restricted to lab use.
+
+
